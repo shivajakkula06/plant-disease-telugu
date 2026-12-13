@@ -1,0 +1,58 @@
+{
+  "train": {
+    "tomato": {
+      "source_dir": "plantvillage",
+      "classes": {
+        "Healthy": ["tomato___healthy", "tomato_healthy"],
+        "Early_blight": ["tomato___early_blight"],
+        "Late_blight": ["tomato___late_blight"],
+        "Leaf_mold": ["tomato___leaf_mold"],
+        "Septoria_leaf_spot": ["tomato___septoria_leaf_spot"],
+        "Bacterial_spot": ["tomato___bacterial_spot"],
+        "Target_spot": ["tomato___target_spot"],
+        "Mosaic_virus": ["tomato___tomato_mosaic_virus", "tomato___mosaic_virus"],
+        "Yellow_leaf_curl_virus": ["tomato___tomato_yellow_leaf_curl_virus", "tomato___yellow_leaf_curl_virus"]
+      }
+    },
+    "potato": {
+      "source_dir": "plantvillage",
+      "classes": {
+        "Healthy": ["potato___healthy", "potato_healthy"],
+        "Early_blight": ["potato___early_blight"],
+        "Late_blight": ["potato___late_blight"]
+      }
+    },
+    "rice": {
+      "source_dir": "paddy",
+      "classes": {
+        "Bacterial_leaf_blight": ["bacterial_leaf_blight", "bacterialblight"],
+        "Brown_spot": ["brown_spot", "brownspot"],
+        "Leaf_smut": ["leaf_smut", "leafsmut"],
+        "Blast": ["blast"]
+      }
+    }
+  },
+  "field_test": {
+    "tomato": {
+      "source_dir": "plantdoc",
+      "classes": {
+        "Healthy": ["healthy", "tomato healthy"],
+        "Early_blight": ["early_blight", "tomato early blight", "tomato early_blight"],
+        "Late_blight": ["late_blight", "tomato late blight", "tomato late_blight"],
+        "Leaf_mold": ["leaf_mold", "tomato leaf mold", "tomato leaf_mold"],
+        "Septoria_leaf_spot": ["septoria_leaf_spot", "tomato septoria leaf spot", "tomato septoria_leaf_spot"],
+        "Bacterial_spot": ["bacterial_spot", "tomato bacterial leaf spot", "tomato bacterial_spot"],
+        "Mosaic_virus": ["mosaic_virus", "tomato mosaic virus", "tomato mosaic_virus"],
+        "Yellow_leaf_curl_virus": ["yellow_leaf_curl_virus", "tomato yellow leaf curl virus", "tomato yellow_leaf_curl_virus"]
+      }
+    },
+    "potato": {
+      "source_dir": "plantdoc",
+      "classes": {
+        "Healthy": ["healthy", "potato healthy"],
+        "Early_blight": ["early_blight", "potato early blight", "potato early_blight"],
+        "Late_blight": ["late_blight", "potato late blight", "potato late_blight"]
+      }
+    }
+  }
+}
